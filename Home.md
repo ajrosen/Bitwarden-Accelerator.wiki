@@ -1,1 +1,1 @@
-Welcome to the Bitwarden-Accelerator wiki!
+Welcome to the Bitwarden Accelerator wiki! Here you will find more detailed technical information about the workflow. I hope it helps with any issues you might be having, or satisfies your curiosity.
